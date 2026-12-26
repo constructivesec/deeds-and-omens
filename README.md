@@ -38,6 +38,6 @@ You also need a Renown track and a round marker, which aren't included yet. Pape
 
 ## License
 
-Deeds & Omens © 2026 Brian Quick. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can share and adapt it for noncommercial use if you give credit and share your version under the same license.
+Deeds & Omens © 2026 constructivesec. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can share and adapt it for noncommercial use if you give credit and share your version under the same license.
 
 **Icons:** The card icons are not covered by this license. They were made by Lorc, Delapouite, Skoll, Kier Heyl and Pierre Leducq, available on [game-icons.net](https://game-icons.net) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Icons were recolored and resized.
