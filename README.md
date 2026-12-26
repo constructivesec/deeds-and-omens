@@ -15,7 +15,7 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 
 Use letter paper at actual size, double-sided, flipped on the long edge. Cards are 63 x 88 mm, the standard trading card size. For 5 to 6 players, print pages 1 to 10 twice.
 
-You also need a Renown track and a round marker, which aren't included yet. Paper and a spare token work fine.
+You also need a number counter for each player to track Renown, and something to mark the round. Any 3D-printed life counter that goes to at least 99 works.
 
 ## Print the tiles and pieces
 
