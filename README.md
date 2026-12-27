@@ -11,7 +11,7 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 - [Rulebook (PDF)](rules/deeds-and-omens-rulebook.pdf)
 - [Printable cards (PDF)](cards/deeds-and-omens-cards.pdf)
 - [Tiles and border rails (STL)](stl/tiles)
-- [Player pieces and Dragon (STL)](stl/pieces)
+- [Player pieces, Dragon and Market markers (STL)](stl/pieces)
 - [Renown and round counters (STL)](stl/counters)
 
 ## Print the cards
@@ -33,10 +33,12 @@ You also need a Renown counter for each player and one round counter. Print the 
 | `border-rail.stl` | 30 | 38 |
 | `one-player-set.stl` | 1 per player | 1 per player |
 | `dragon.stl` (advanced rules) | 1 | 1 |
+| `market-markers.stl` (advanced rules) | 1 | 1 |
 
 - Tiles are 76.2 mm (3 inches) edge to edge.
 - Settings that worked on a Bambu Lab P1S with PLA: 0.4 mm nozzle, 0.20 mm layers, 2 walls, 15% infill, no supports, textured PEI plate.
 - `one-player-set.stl` holds 15 Roads, 5 Camps, 3 Keeps and 3 Monuments. Print each player's set in a different color.
+- `market-markers.stl` holds the five numbered markers for the Market powers. Each stands in the square spot on a Market tile. Leave out number 5 with 3 to 4 players.
 - Print one tile and one border rail first and check that they fit together. The joints have a 0.25 mm gap, and printers vary.
 
 ## Print the counters
