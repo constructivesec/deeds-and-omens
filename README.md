@@ -1,3 +1,5 @@
+![A 4-player board of 19 hex tiles, with cards and four players' pieces](images/board.jpg)
+
 # Deeds & Omens
 
 The throne is vacant, and the realm will crown whoever earns the most Renown.
@@ -10,12 +12,13 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 - [Printable cards (PDF)](cards/deeds-and-omens-cards.pdf)
 - [Tiles and border rails (STL)](stl/tiles)
 - [Player pieces and Dragon (STL)](stl/pieces)
+- [Renown and round counters (STL)](stl/counters)
 
 ## Print the cards
 
 Use letter paper at actual size, double-sided, flipped on the long edge. Cards are 63 x 88 mm, the standard trading card size. For 5 to 6 players, print pages 1 to 10 twice.
 
-You also need a number counter for each player to track Renown, and something to mark the round. Any 3D-printed life counter that goes to at least 99 works.
+You also need a Renown counter for each player and one round counter. Print the ones below, or use any counter that goes to 99.
 
 ## Print the tiles and pieces
 
@@ -35,6 +38,22 @@ You also need a number counter for each player to track Renown, and something to
 - Settings that worked on a Bambu Lab P1S with PLA: 0.4 mm nozzle, 0.20 mm layers, 2 walls, 15% infill, no supports, textured PEI plate.
 - `one-player-set.stl` holds 15 Roads, 5 Camps, 3 Keeps and 3 Monuments. Print each player's set in a different color.
 - Print one tile and one border rail first and check that they fit together. The joints have a 0.25 mm gap, and printers vary.
+
+## Print the counters
+
+Each counter is a tray, two number wheels and a lid. They snap together with no glue or hardware. Make one with the Renown lid for each player, plus one with the round lid for the table.
+
+| File | 3 players | 4 players | 5 players | 6 players |
+| --- | --- | --- | --- | --- |
+| `tray.stl` | 4 | 5 | 6 | 7 |
+| `tens-wheel.stl` | 4 | 5 | 6 | 7 |
+| `ones-wheel.stl` | 4 | 5 | 6 | 7 |
+| `renown-lid.stl` | 3 | 4 | 5 | 6 |
+| `round-lid.stl` | 1 | 1 | 1 | 1 |
+
+- Print the wheels in a color that stands out from the tray. The digits are cut through, so the tray color shows in them.
+- To assemble, set the wheels on the posts with the words facing up, TENS on the left and ONES on the right, then slide the lid on from the right until it snaps.
+- This design hasn't been test printed yet, so make one before you print the full set.
 
 ## License
 
