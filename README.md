@@ -30,7 +30,8 @@ You also need a Renown counter for each player and one round counter. Print the 
 | `elderwood.stl` (wood) | 3 | 5 |
 | `giants-quarry.stl` (stone) | 3 | 5 |
 | `market.stl` | 4 | 5 |
-| `border-rail.stl` | 30 | 38 |
+| `edge-long.stl` | 6 | 6 |
+| `edge-addon.stl` | 0 | 4 |
 | `one-player-set.stl` | 1 per player | 1 per player |
 | `dragon.stl` (advanced rules) | 1 | 1 |
 | `market-markers.stl` (advanced rules) | 1 | 1 |
@@ -39,7 +40,8 @@ You also need a Renown counter for each player and one round counter. Print the 
 - Settings that worked on a Bambu Lab P1S with PLA: 0.4 mm nozzle, 0.20 mm layers, 2 walls, 15% infill, no supports, textured PEI plate.
 - `one-player-set.stl` holds 15 Roads, 5 Camps, 3 Keeps and 3 Monuments. Print each player's set in a different color.
 - `market-markers.stl` holds the five numbered markers for the Market powers. Each stands in the square spot on a Market tile. Leave out number 5 with 3 to 4 players.
-- Print one tile and one border rail first and check that they fit together. The joints have a 0.25 mm gap, and printers vary.
+- The edge pieces close the outside of the board. Six long ones go around the 3 to 4 player board. For 5 to 6 players, add a short one in the middle of each of the four longer sides. Six long pieces fit on one 256 mm plate. They haven't been test printed yet. `border-rail.stl` is the older single-edge version (30 or 38 needed), and the two kinds can be mixed.
+- Print one tile and one edge piece first and check that they fit together. The joints have a 0.25 mm gap, and printers vary.
 
 ## Print the counters
 
