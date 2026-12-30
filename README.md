@@ -4,13 +4,13 @@
 
 The throne is vacant, and the realm will crown whoever earns the most Renown.
 
-Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of interlocking hex tiles. There are no dice. Two face-up Omen cards show which lands will produce each round, so you can plan ahead. Gather gold, silver, iron, wood and stone, trade with your rivals, and build Roads, Camps and Keeps. Only completed Deeds earn Renown, and the player with the least Renown goes first each round, so nobody is out of the running early.
+Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of interlocking hex tiles. There are no dice. Two face-up Omen cards show which lands will produce each round, so you can plan ahead. Gather gold, silver, iron, wood and stone, trade with your rivals, and build Roads, Camps and Keeps. Completed Deeds earn Renown, every player has a secret goal worth a little more, and the player with the least Renown goes first each round, so nobody is out of the running early.
 
 ## What's here
 
 - [Rulebook (PDF)](rules/deeds-and-omens-rulebook.pdf)
 - [Printable cards (PDF)](cards/deeds-and-omens-cards.pdf)
-- [Printable secret goal cards, optional (PDF)](cards/deeds-and-omens-goal-cards.pdf)
+- [Secret goal cards on their own (PDF)](cards/deeds-and-omens-goal-cards.pdf)
 - [Tiles and border rails (STL)](stl/tiles)
 - [Player pieces, Dragon and Market markers (STL)](stl/pieces)
 - [Renown and round counters (STL)](stl/counters)
@@ -19,7 +19,7 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 
 Use letter paper at actual size, double-sided, flipped on the long edge. Cards are 63 x 88 mm, the standard trading card size. Print pages 1 to 10 twice, because you need two copies of each Deed.
 
-The secret goal cards are for an optional rule in the rulebook. Print that file once, with the same settings. It holds all 12 cards on two sheets, enough for 3 to 6 players.
+The 12 secret goal cards are pages 37 to 40, and you need one of each. If you already printed the cards before secret goals were added, print the separate goal card file instead.
 
 You also need a Renown counter for each player and one round counter. Print the ones below, or use any counter that goes to 99.
 
