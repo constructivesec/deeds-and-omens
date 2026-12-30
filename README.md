@@ -10,6 +10,7 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 
 - [Rulebook (PDF)](rules/deeds-and-omens-rulebook.pdf)
 - [Printable cards (PDF)](cards/deeds-and-omens-cards.pdf)
+- [Printable secret goal cards, optional (PDF)](cards/deeds-and-omens-goal-cards.pdf)
 - [Tiles and border rails (STL)](stl/tiles)
 - [Player pieces, Dragon and Market markers (STL)](stl/pieces)
 - [Renown and round counters (STL)](stl/counters)
@@ -17,6 +18,8 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 ## Print the cards
 
 Use letter paper at actual size, double-sided, flipped on the long edge. Cards are 63 x 88 mm, the standard trading card size. Print pages 1 to 10 twice, because you need two copies of each Deed.
+
+The secret goal cards are for an optional rule in the rulebook. Print that file once, with the same settings. It holds all 12 cards on two sheets, enough for 3 to 6 players.
 
 You also need a Renown counter for each player and one round counter. Print the ones below, or use any counter that goes to 99.
 
