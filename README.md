@@ -19,7 +19,7 @@ Deeds & Omens is a fantasy board game for 3 to 6 players, played on a map of int
 
 Use letter paper at actual size, double-sided, flipped on the long edge. Cards are 63 x 88 mm, the standard trading card size. Print pages 1 to 10 twice, because you need two copies of each Deed.
 
-The 12 secret goal cards are pages 37 to 40, and you need one of each. If you already printed the cards before secret goals were added, print the separate goal card file instead.
+The 12 secret goal cards are pages 37 to 40, and you need one of each. If you have an older set, print the separate goal card file, plus pages 13 to 16 for the new reference cards.
 
 You also need a Renown counter for each player and one round counter. Print the ones below, or use any counter that goes to 99.
 
