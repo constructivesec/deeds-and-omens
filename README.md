@@ -25,6 +25,8 @@ You also need a Renown counter for each player and one round counter. Print the 
 
 ## Print the tiles and pieces
 
+Every tile, piece and counter here has been test printed.
+
 | File | 3 to 4 players | 5 to 6 players |
 | --- | --- | --- |
 | `dragons-hoard.stl` (gold) | 3 | 5 |
@@ -43,7 +45,7 @@ You also need a Renown counter for each player and one round counter. Print the 
 - Settings that worked on a Bambu Lab P1S with PLA: 0.4 mm nozzle, 0.20 mm layers, 2 walls, 15% infill, no supports, textured PEI plate.
 - `one-player-set.stl` holds 15 Roads, 5 Camps, 3 Keeps and 3 Monuments. Print each player's set in a different color.
 - `market-markers.stl` holds the five numbered markers for the Market powers. Each stands in the square spot on a Market tile. Leave out number 5 with 3 to 4 players.
-- The edge pieces close the outside of the board. Six long ones go around the 3 to 4 player board. For 5 to 6 players, add a short one in the middle of each of the four longer sides. Six long pieces fit on one 256 mm plate. They haven't been test printed yet. `border-rail.stl` is the older single-edge version (30 or 38 needed), and the two kinds can be mixed.
+- The edge pieces close the outside of the board. Six long ones go around the 3 to 4 player board. For 5 to 6 players, add a short one in the middle of each of the four longer sides. Six long pieces fit on one 256 mm plate. `border-rail.stl` is the older single-edge version (30 or 38 needed), and the two kinds can be mixed.
 - Print one tile and one edge piece first and check that they fit together. The joints have a 0.25 mm gap, and printers vary.
 
 ## Print the counters
@@ -60,7 +62,7 @@ Each counter is a tray, two number wheels and a lid. They snap together with no 
 
 - Print the wheels in a color that stands out from the tray. The digits are cut through, so the tray color shows in them.
 - To assemble, set the wheels on the posts with the words facing up, TENS on the left and ONES on the right, then slide the lid on from the right until it snaps.
-- This design hasn't been test printed yet, so make one before you print the full set.
+- Make one first to check the fit, since printers vary.
 
 ## License
 
