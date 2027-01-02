@@ -1,4 +1,4 @@
-![A 4-player board of 19 hex tiles, with cards and four players' pieces](images/board.jpg)
+![A 4-player board of 19 hex tiles inside the outer frame and city wall, with cards, a face-down secret goal and four players' pieces](images/board.jpg)
 
 # Deeds & Omens
 
